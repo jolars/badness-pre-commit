@@ -21,7 +21,7 @@ repos:
     # badness version
     rev: v0.32.0
     hooks:
-      # Lint .tex, .sty, .cls, .dtx, .ins, and .bib files
+      # Lint .tex, .sty, .cls, .dtx, .ins, .bib, and .tikz files
       - id: badness-lint
       # Format the same files in place
       - id: badness-format
